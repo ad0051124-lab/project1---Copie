@@ -1,14 +1,13 @@
 body{background-color:lightblue;background-attachment: fixed;background-size:cover;background-position:center center;font-family:Arial, sans-serif;}
 h1,h2{text-align:left;color:black;font-family:arial, sans-serif;
 font-style: italic;text-shadow: 3px 5px 15px rgba(0,0,0,0.6)}
- img{width:70%;height: auto;display:block;margin:0 auto;justify-content: space-between;gap: 20px;flex-wrap: wrap;border: 5px black solid;border-radius: 30px;
+ img{width:50%;height: 50%;display:block;margin:0 auto;justify-content: space-between;gap: 20px;flex-wrap: wrap;border: 5px black solid;border-radius: 30px;
 }
 ul{font-size:3em;font-family: Arial, sans-serif;font-style: italic;font-weight: bold;color:darkblack;text-align:center;text-shadow: 3px 6px 9px rgba(0,0,0,0.6);}
 a{color:darkblue;text-decoration:none;font-family: Arial, sans-serif;font-style: italic;font-weight: normal;border: 3px darkblue solid; border-radius: 20px;box-shadow: 3px 6px 0px   rgba(0,0,0,0.6);}
 p{font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
-li{border: 3px black solid;border-radius: 40px;}
+li{border: 3px black solid;border-radius:50px;}
 a:hover{text-decoration: underline;color: blue;}
 img:hover{opacity: 0.8;}
 a:active{color:darkblue;opacity: 0.8;}
-h1:hover{color: white;}
-h2:hover{color: white;}
+ul:hover{font-weight:normal;}
