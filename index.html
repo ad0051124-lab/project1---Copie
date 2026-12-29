@@ -7,8 +7,35 @@
     <title>"robbie lens photographie .site web</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <form action="index2.html" method="get"> <label for="prenom">Prénom:</label>
+        <fieldset>
+            <legend>champ a remplir:</legend>
+        <input type="text" id="prenom" name="prenom" placeholder=" David" maxlength="20" required><br><br>
+        <label for="ameliorer">Comment puis-je améliorer mon service?</label>
+        <textarea id="ameliorer" name="ameliorer" placeholder=" Votre feedback est important pour nous!" maxlength="200"></textarea><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="votre email" required><br><br>
+        <label for="telephone">Téléphone:</label>
+        <input type="tel" id="telephone" name="telephone" placeholder="06 12 34 56 78" pattern="[0-9]{2} [0-9]{2} [0-9]{2} [0-9]{2} [0-9]{2}" maxlength="10" ><br><br> </fieldset>
+        <fieldset>
+            <legend>Choisissez un service:</legend>
+        <h1>plusiers choix</h1><div><div><input type="checkbox" id="choix" name="choix"><label for="projects creatif"> projets créatifs</label></div> <div><input type="checkbox" id="choix" name="choix"><label for="photographie d'événements spéciaux"> photographie d'événements spéciaux</label><div><input type="checkbox" id="choix" name="choix"><label for="photographie commerciale"> photographie commerciale</label> </div> <div><input type="checkbox" id="choix" name="choix"><label for="photographie de produits"> photographie de produits</label><br><br></div></div>
+         <h1>Choisissez un service:</h1>
+        <input type="radio" id="project creatif" name="choix" value="projects creatif"><label for="projects creatif"> projets créatifs</label><br>
+        <input type="radio" id="photographie d'événements spéciaux" name="choix" value="photographie d'événements spéciaux"><label for="photographie d'événements spéciaux"> photographie d'événements spéciaux</label><br>
+        <input type="radio" id="photographie commerciale" name="choix" value="photographie commerciale"><label for="photographie commerciale"> photographie commerciale</label><br>
+        <input type="radio" id="photographie de produits" name="choix" value="photographie de produits"><label for="photographie de produits"> photographie de produits</label><br><br>
+        <label for="service">Sélectionnez un service:</label>
+        <select name="service" id="service" placeholder="choix" required>
+            <option value="projects creatif">Projets créatifs</option>
+            <option value="photographie d'événements spéciaux">Photographie d'événements spéciaux</option>
+            <option value="photographie commerciale">Photographie commerciale</option>
+            <option value="photographie de produits">Photographie de produits</option>
+        </select>
+        </fieldset>
+        <input type="submit" value="Envoyer">
+    </form>
     <header>
         <h1>Robbie Lens Photographie</h1>
     </header>
@@ -20,6 +47,38 @@
     <h1>SERVICES </h1>
 <section><p>je propose une gamme de services photographiques adaptés à vos besoins<br>, que ce soit pour des événements spéciaux, des portraits,<br> des séances en extérieur ou des projets créatifs.<br> Mon objectif est de capturer l'essence de chaque moment <br>et de créer des images qui racontent une histoire.<br>
 donc je vais les lister ci-dessous:</p><br> </section>
+<table>
+    <caption>Liste des services proposés par Robbie Lens Photographie</caption>
+    <tr>
+        <th>Services</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>Séances portraits</td>
+        <td>Des portraits professionnels et artistiques pour capturer votre personnalité.</td>
+    </tr>
+    <tr>
+        <td>Séances en extérieur</td>
+        <td>Des séances photo en plein air pour profiter de la beauté naturelle.</td>
+    </tr>
+    <tr>
+        <td>Photographie d'événements spéciaux</td>
+        <td>Capturer les moments précieux lors de mariages, anniversaires et autres événements.</td>
+    </tr>
+    <tr>
+        <td>Projets créatifs</td>
+        <td>Collaborer sur des projets artistiques uniques et innovants.</td>
+    </tr>
+    <tr>
+        <td>Photographie commerciale</td>
+        <td>Des images professionnelles pour promouvoir votre entreprise ou vos produits.</td>
+    </tr>
+    <tr>
+        <td>Photographie de produits</td>
+        <td>Des photos de haute qualité pour mettre en valeur vos produits.</td>
+    </tr>
+</table>
+
 <h2>LISTE</h2>
 <section><ul>
     <li>
@@ -51,7 +110,7 @@ donc je vais les lister ci-dessous:</p><br> </section>
         </div>
     </li>
 </ul>
- <section<p>Si vous voulez me contacter, mon email est:<h4> robbie.lens@photographie.fr</h4></p>
+ <section> <p>Si vous voulez me contacter, mon email est:<h4> robbie.lens@photographie.fr</h4></p>
  <p><h4> numérode téléphone est: 06 12 34 56 78</h4></p>
  <address> <h4>123 Rue de la Photographie, 75000 Paris, France </h4></address><br> <p >je vais vous montrer mes phothos dans la galerie de photos que j'ai fait pour vous<br> donc je vous invite à cliquer sur le lien ci-dessous pour voir mes photos<br> et si vous voulez me contacter pour des services photographiques, <br>n'hésitez pas à utiliser les informations de contact fournies ci-dessus.</p>
 <a href="index2.html">galerie de photos</a> </section>
